@@ -1,0 +1,62 @@
+=== JoyCaption Download Log ===
+
+Target: E:/ComfyUI/models/Joy_caption/cgrkzexw-599808
+Dir exists: True
+huggingface_hub imported OK
+[DOWNLOAD] clip_model.pt...
+  -> ERROR: RepositoryNotFoundError: 401 Client Error. (Request ID: Root=1-69ca16d2-0e0c2c5e2f74b3590d00699b;19363c99-a3ef-4650-9d60-3893cdaf4d5f)
+
+Repository Not Found for url: https://huggingface.co/fancyfeast/joy-caption-alpha-two/resolve/main/cgrkzexw-599808/clip_model.pt.
+Please make sure you specified the correct `repo_id` and `repo_type`.
+If you are trying to access a private or gated repo, make sure you are authenticated. For more details, see https://huggingface.co/docs/huggingface_hub/authentication
+Invalid username or password.
+[DOWNLOAD] image_adapter.pt...
+  -> ERROR: RepositoryNotFoundError: 401 Client Error. (Request ID: Root=1-69ca16d2-073043ff459572e9146b9f0d;745f49e4-c190-4f0f-929c-f95482724116)
+
+Repository Not Found for url: https://huggingface.co/fancyfeast/joy-caption-alpha-two/resolve/main/cgrkzexw-599808/image_adapter.pt.
+Please make sure you specified the correct `repo_id` and `repo_type`.
+If you are trying to access a private or gated repo, make sure you are authenticated. For more details, see https://huggingface.co/docs/huggingface_hub/authentication
+Invalid username or password.
+[DOWNLOAD] text_model/adapter_config.json...
+  -> ERROR: RepositoryNotFoundError: 401 Client Error. (Request ID: Root=1-69ca16d3-3671955a380c29c65456a05d;e2f6696b-f811-478e-ba98-ec9441a781d2)
+
+Repository Not Found for url: https://huggingface.co/fancyfeast/joy-caption-alpha-two/resolve/main/cgrkzexw-599808/text_model/adapter_config.json.
+Please make sure you specified the correct `repo_id` and `repo_type`.
+If you are trying to access a private or gated repo, make sure you are authenticated. For more details, see https://huggingface.co/docs/huggingface_hub/authentication
+Invalid username or password.
+[DOWNLOAD] text_model/adapter_model.safetensors...
+  -> ERROR: RepositoryNotFoundError: 401 Client Error. (Request ID: Root=1-69ca16d3-4993342c6899e3de70feeb28;731ba6c3-c28a-4c95-8605-51f53c1f2ad3)
+
+Repository Not Found for url: https://huggingface.co/fancyfeast/joy-caption-alpha-two/resolve/main/cgrkzexw-599808/text_model/adapter_model.safetensors.
+Please make sure you specified the correct `repo_id` and `repo_type`.
+If you are trying to access a private or gated repo, make sure you are authenticated. For more details, see https://huggingface.co/docs/huggingface_hub/authentication
+Invalid username or password.
+[DOWNLOAD] text_model/special_tokens_map.json...
+  -> ERROR: RepositoryNotFoundError: 401 Client Error. (Request ID: Root=1-69ca16d3-02465a031f2d6d9d2ed8247e;326e2f18-b48a-4a75-9b1c-5702d714ce5f)
+
+Repository Not Found for url: https://huggingface.co/fancyfeast/joy-caption-alpha-two/resolve/main/cgrkzexw-599808/text_model/special_tokens_map.json.
+Please make sure you specified the correct `repo_id` and `repo_type`.
+If you are trying to access a private or gated repo, make sure you are authenticated. For more details, see https://huggingface.co/docs/huggingface_hub/authentication
+Invalid username or password.
+[DOWNLOAD] text_model/tokenizer.json...
+  -> ERROR: RepositoryNotFoundError: 401 Client Error. (Request ID: Root=1-69ca16d3-409dc61369d7a3563cf69e9d;b13258de-d57f-47c9-b72a-e43f79d59a77)
+
+Repository Not Found for url: https://huggingface.co/fancyfeast/joy-caption-alpha-two/resolve/main/cgrkzexw-599808/text_model/tokenizer.json.
+Please make sure you specified the correct `repo_id` and `repo_type`.
+If you are trying to access a private or gated repo, make sure you are authenticated. For more details, see https://huggingface.co/docs/huggingface_hub/authentication
+Invalid username or password.
+[DOWNLOAD] text_model/tokenizer_config.json...
+  -> ERROR: RepositoryNotFoundError: 401 Client Error. (Request ID: Root=1-69ca16d3-7d4fb9c249f1b7335f1fad8b;857a38ac-fe7b-4668-93f3-56babb164510)
+
+Repository Not Found for url: https://huggingface.co/fancyfeast/joy-caption-alpha-two/resolve/main/cgrkzexw-599808/text_model/tokenizer_config.json.
+Please make sure you specified the correct `repo_id` and `repo_type`.
+If you are trying to access a private or gated repo, make sure you are authenticated. For more details, see https://huggingface.co/docs/huggingface_hub/authentication
+Invalid username or password.
+
+Verifying...
+  [MISSING] clip_model.pt
+  [MISSING] image_adapter.pt
+  [MISSING] text_model/tokenizer.json
+  [MISSING] text_model/adapter_config.json
+
+Done!

@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:github.com)",
+      "Bash(cd:*)",
+      "Bash(C:/Users/mikec/anaconda3/python.exe -c \"import torch; print\\(f'PyTorch: {torch.__version__}'\\); print\\(f'CUDA: {torch.version.cuda}'\\); print\\(f'cuDNN: {torch.backends.cudnn.version\\(\\)}'\\)\")",
+      "Bash(KMP_DUPLICATE_LIB_OK=TRUE C:/Users/mikec/anaconda3/python.exe -c \"import torch; print\\(f'PyTorch: {torch.__version__}'\\); print\\(f'CUDA: {torch.version.cuda}'\\); print\\(f'cuDNN: {torch.backends.cudnn.version\\(\\)}'\\); print\\(f'GPU: {torch.cuda.get_device_name\\(0\\)}'\\)\")",
+      "Bash(KMP_DUPLICATE_LIB_OK=TRUE C:/Users/mikec/anaconda3/python.exe -c \"import xformers; print\\(f'xformers: {xformers.__version__}'\\)\")",
+      "Bash(KMP_DUPLICATE_LIB_OK=TRUE C:/Users/mikec/anaconda3/python.exe -c \"import sys; print\\(f'Python: {sys.version}'\\); print\\(f'Path: {sys.executable}'\\)\")",
+      "Bash(KMP_DUPLICATE_LIB_OK=TRUE C:/Users/mikec/anaconda3/python.exe -m pip index versions torch --index-url https://download.pytorch.org/whl/nightly/cu130 2>&1 | head -5)",
+      "Bash(KMP_DUPLICATE_LIB_OK=TRUE C:/Users/mikec/anaconda3/python.exe -m pip index versions torch --index-url https://download.pytorch.org/whl/nightly/cu128 2>&1 | head -5)",
+      "Bash(KMP_DUPLICATE_LIB_OK=TRUE C:/Users/mikec/anaconda3/python.exe -m pip index versions torch --index-url https://download.pytorch.org/whl/cu128 2>&1 | head -5)",
+      "Bash(KMP_DUPLICATE_LIB_OK=TRUE C:/Users/mikec/anaconda3/python.exe -m pip index versions torch --index-url https://download.pytorch.org/whl/cu130 2>&1 | head -5)",
+      "Bash(KMP_DUPLICATE_LIB_OK=TRUE C:/Users/mikec/anaconda3/python.exe -m pip index versions xformers --index-url https://download.pytorch.org/whl/cu130 2>&1 | head -5)",
+      "Bash(KMP_DUPLICATE_LIB_OK=TRUE C:/Users/mikec/anaconda3/python.exe -m pip index versions torch --index-url https://download.pytorch.org/whl/test/cu130 2>&1 | head -5)",
+      "Bash(KMP_DUPLICATE_LIB_OK=TRUE C:/Users/mikec/anaconda3/python.exe -m pip index versions torchvision --index-url https://download.pytorch.org/whl/test/cu130 2>&1 | head -3)",
+      "Bash(KMP_DUPLICATE_LIB_OK=TRUE C:/Users/mikec/anaconda3/python.exe -m pip index versions torchaudio --index-url https://download.pytorch.org/whl/test/cu130 2>&1 | head -3)",
+      "Bash(KMP_DUPLICATE_LIB_OK=TRUE C:/Users/mikec/anaconda3/python.exe -m pip index versions xformers --index-url https://download.pytorch.org/whl/test/cu130 2>&1 | head -3)",
+      "Bash(taskkill:*)",
+      "Bash(curl:*)",
+      "Bash(xargs grep:*)",
+      "Bash(E:ComfyUIvenv_cu130Scriptspython.exe --version)",
+      "Bash(cmd.exe /c \"E:\\\\ComfyUI\\\\venv_cu130\\\\Scripts\\\\python.exe --version\")",
+      "Bash(cmd.exe /c \"E:\\\\ComfyUI\\\\venv_cu130\\\\Scripts\\\\python.exe --version && E:\\\\ComfyUI\\\\venv_cu130\\\\Scripts\\\\python.exe -c \"\"import torch; print\\(''CUDA:'', torch.version.cuda\\); print\\(''Python:'', __import__\\(''sys''\\).version\\)\"\"\")",
+      "Bash(cmd.exe /c \"dir /ad /b E:\\\\ComfyUI\"\")",
+      "Bash(cmd.exe /c \"dir /s /b E:\\\\ComfyUI\\\\models\\\\Joy_caption 2>nul || echo FOLDER_NOT_FOUND\")",
+      "Bash(cmd.exe /c \"E:\\\\ComfyUI\\\\venv_cu130\\\\Scripts\\\\pip.exe install huggingface_hub\")",
+      "Bash(cmd.exe /c \"E:\\\\ComfyUI\\\\venv_cu130\\\\Scripts\\\\python.exe -c \"\"from huggingface_hub import snapshot_download; snapshot_download\\(repo_id=''John6666/joy-caption-alpha-two-cli-mod'', local_dir=''E:/ComfyUI/models/Joy_caption/cgrkzexw-599808''\\)\"\"\")",
+      "Bash(cmd.exe /c \"E:\\\\ComfyUI\\\\venv_cu130\\\\Scripts\\\\python.exe E:\\\\ComfyUI\\\\download_joycaption.py\")"
+    ]
+  }
+}

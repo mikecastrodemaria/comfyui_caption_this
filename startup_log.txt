@@ -1,0 +1,218 @@
+[ 8:33:11,17] "=== Démarrage de ComfyUI - 18/09/2025  8:33:11,17 ===" 
+[ 8:33:14,94] "Vérification de xformers..." 
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "D:\Github\ComfyUI\venv\lib\site-packages\xformers\__init__.py", line 9, in <module>
+    import torch
+  File "D:\Github\ComfyUI\venv\lib\site-packages\torch\__init__.py", line 2264, in <module>
+    from torch import quantization as quantization  # usort: skip
+  File "D:\Github\ComfyUI\venv\lib\site-packages\torch\quantization\__init__.py", line 2, in <module>
+    from .fake_quantize import *  # noqa: F403
+  File "D:\Github\ComfyUI\venv\lib\site-packages\torch\quantization\fake_quantize.py", line 10, in <module>
+    from torch.ao.quantization.fake_quantize import (
+  File "D:\Github\ComfyUI\venv\lib\site-packages\torch\ao\quantization\__init__.py", line 12, in <module>
+    from .pt2e._numeric_debugger import (  # noqa: F401
+  File "D:\Github\ComfyUI\venv\lib\site-packages\torch\ao\quantization\pt2e\_numeric_debugger.py", line 9, in <module>
+    from torch.ao.quantization.pt2e.graph_utils import bfs_trace_with_node_process
+  File "D:\Github\ComfyUI\venv\lib\site-packages\torch\ao\quantization\pt2e\graph_utils.py", line 9, in <module>
+    from torch.export import ExportedProgram
+  File "D:\Github\ComfyUI\venv\lib\site-packages\torch\export\__init__.py", line 17, in <module>
+    from torch.fx.passes.infra.pass_base import PassResult
+  File "D:\Github\ComfyUI\venv\lib\site-packages\torch\fx\passes\__init__.py", line 1, in <module>
+    from . import (
+  File "D:\Github\ComfyUI\venv\lib\site-packages\torch\fx\passes\graph_drawer.py", line 24, in <module>
+    import pydot
+  File "D:\Github\ComfyUI\venv\lib\site-packages\pydot\__init__.py", line 19, in <module>
+    from pydot.classes import FrozenDict  # noqa: F401, E402
+ImportError: cannot import name 'FrozenDict' from 'pydot.classes' (D:\Github\ComfyUI\venv\lib\site-packages\pydot\classes.py)
+[ 8:33:16,16] "xformers non fonctionnel. Tentative de réparation..." 
+[ 8:33:16,20] "Échec de l'installation de xformers. Démarrage en mode dégradé..." 
+[ 8:33:16,20] "Lancement de ComfyUI..." 
+usage: main.py [-h] [--listen [IP]] [--port PORT] [--tls-keyfile TLS_KEYFILE]
+               [--tls-certfile TLS_CERTFILE] [--enable-cors-header [ORIGIN]]
+               [--max-upload-size MAX_UPLOAD_SIZE]
+               [--base-directory BASE_DIRECTORY]
+               [--extra-model-paths-config PATH [PATH ...]]
+               [--output-directory OUTPUT_DIRECTORY]
+               [--temp-directory TEMP_DIRECTORY]
+               [--input-directory INPUT_DIRECTORY] [--auto-launch]
+               [--disable-auto-launch] [--cuda-device DEVICE_ID]
+               [--default-device DEFAULT_DEVICE_ID] [--cuda-malloc |
+               --disable-cuda-malloc] [--force-fp32 | --force-fp16]
+               [--fp32-unet | --fp64-unet | --bf16-unet | --fp16-unet |
+               --fp8_e4m3fn-unet | --fp8_e5m2-unet | --fp8_e8m0fnu-unet]
+               [--fp16-vae | --fp32-vae | --bf16-vae] [--cpu-vae]
+               [--fp8_e4m3fn-text-enc | --fp8_e5m2-text-enc |
+               --fp16-text-enc | --fp32-text-enc | --bf16-text-enc]
+               [--force-channels-last] [--directml [DIRECTML_DEVICE]]
+               [--oneapi-device-selector SELECTOR_STRING]
+               [--disable-ipex-optimize] [--supports-fp8-compute]
+               [--preview-method [none,auto,latent2rgb,taesd]]
+               [--preview-size PREVIEW_SIZE] [--cache-classic |
+               --cache-lru CACHE_LRU | --cache-none]
+               [--use-split-cross-attention | --use-quad-cross-attention |
+               --use-pytorch-cross-attention | --use-sage-attention |
+               --use-flash-attention] [--disable-xformers]
+               [--force-upcast-attention | --dont-upcast-attention]
+               [--gpu-only | --highvram | --normalvram | --lowvram |
+               --novram | --cpu] [--reserve-vram RESERVE_VRAM]
+               [--async-offload] [--force-non-blocking]
+               [--default-hashing-function {md5,sha1,sha256,sha512}]
+               [--disable-smart-memory] [--deterministic] [--fast [FAST ...]]
+               [--mmap-torch-files] [--disable-mmap] [--dont-print-server]
+               [--quick-test-for-ci] [--windows-standalone-build]
+               [--disable-metadata] [--disable-all-custom-nodes]
+               [--whitelist-custom-nodes WHITELIST_CUSTOM_NODES [WHITELIST_CUSTOM_NODES ...]]
+               [--disable-api-nodes] [--multi-user]
+               [--verbose [{DEBUG,INFO,WARNING,ERROR,CRITICAL}]]
+               [--log-stdout] [--front-end-version FRONT_END_VERSION]
+               [--front-end-root FRONT_END_ROOT]
+               [--user-directory USER_DIRECTORY]
+               [--enable-compress-response-body]
+               [--comfy-api-base COMFY_API_BASE] [--database-url DATABASE_URL]
+main.py: error: ambiguous option: --fp16 could match --fp16-unet, --fp16-vae, --fp16-text-enc
+[ 9:59:25,49] "=== Démarrage de ComfyUI - 25/01/2026  9:59:25,49 ===" 
+[ 9:59:25,65] "Vérification de xformers..." 
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ModuleNotFoundError: No module named 'xformers'
+[ 9:59:26,37] "xformers non fonctionnel. Tentative de réparation..." 
+WARNING: Skipping xformers as it is not installed.
+Looking in indexes: https://download.pytorch.org/whl/cu128
+Collecting xformers
+  Downloading https://download.pytorch.org/whl/cu128/xformers-0.0.34-cp39-abi3-win_amd64.whl.metadata (1.0 kB)
+Requirement already satisfied: numpy in d:\github\comfyui\venv\lib\site-packages (from xformers) (2.2.6)
+Collecting torch==2.10.0 (from xformers)
+  Downloading https://download.pytorch.org/whl/cu128/torch-2.10.0%2Bcu128-cp310-cp310-win_amd64.whl.metadata (29 kB)
+Requirement already satisfied: filelock in d:\github\comfyui\venv\lib\site-packages (from torch==2.10.0->xformers) (3.17.0)
+Requirement already satisfied: typing-extensions>=4.10.0 in d:\github\comfyui\venv\lib\site-packages (from torch==2.10.0->xformers) (4.12.2)
+Requirement already satisfied: sympy>=1.13.3 in d:\github\comfyui\venv\lib\site-packages (from torch==2.10.0->xformers) (1.14.0)
+Requirement already satisfied: networkx>=2.5.1 in d:\github\comfyui\venv\lib\site-packages (from torch==2.10.0->xformers) (3.4.2)
+Requirement already satisfied: jinja2 in d:\github\comfyui\venv\lib\site-packages (from torch==2.10.0->xformers) (3.1.6)
+Requirement already satisfied: fsspec>=0.8.5 in d:\github\comfyui\venv\lib\site-packages (from torch==2.10.0->xformers) (2025.9.0)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in d:\github\comfyui\venv\lib\site-packages (from sympy>=1.13.3->torch==2.10.0->xformers) (1.3.0)
+Requirement already satisfied: MarkupSafe>=2.0 in d:\github\comfyui\venv\lib\site-packages (from jinja2->torch==2.10.0->xformers) (3.0.2)
+Downloading https://download.pytorch.org/whl/cu128/xformers-0.0.34-cp39-abi3-win_amd64.whl (103.2 MB)
+   ---------------------------------------- 103.2/103.2 MB 104.5 MB/s  0:00:01
+Downloading https://download.pytorch.org/whl/cu128/torch-2.10.0%2Bcu128-cp310-cp310-win_amd64.whl (2867.4 MB)
+   ---------------------------------------- 2.9/2.9 GB 52.5 MB/s  0:00:27
+Installing collected packages: torch, xformers
+  Attempting uninstall: torch
+    Found existing installation: torch 2.10.0.dev20251009+cu128
+    Uninstalling torch-2.10.0.dev20251009+cu128:
+      Successfully uninstalled torch-2.10.0.dev20251009+cu128
+  Rolling back uninstall of torch
+  Moving to d:\github\comfyui\venv\lib\site-packages\functorch\
+   from D:\Github\ComfyUI\venv\Lib\site-packages\~unctorch
+  Moving to d:\github\comfyui\venv\lib\site-packages\torch-2.10.0.dev20251009+cu128.dist-info\
+   from D:\Github\ComfyUI\venv\Lib\site-packages\~orch-2.10.0.dev20251009+cu128.dist-info
+  Moving to d:\github\comfyui\venv\lib\site-packages\torch\
+   from D:\Github\ComfyUI\venv\Lib\site-packages\~orch
+  Moving to d:\github\comfyui\venv\lib\site-packages\torchgen\
+   from D:\Github\ComfyUI\venv\Lib\site-packages\~orchgen
+  Moving to d:\github\comfyui\venv\scripts\torchfrtrace.exe
+   from C:\Users\mikec\AppData\Local\Temp\pip-uninstall-udem6bmq\torchfrtrace.exe
+  Moving to d:\github\comfyui\venv\scripts\torchrun.exe
+   from C:\Users\mikec\AppData\Local\Temp\pip-uninstall-udem6bmq\torchrun.exe
+ERROR: Could not install packages due to an OSError: [Errno 28] No space left on device
+
+
+[10:00:13,18] "Échec de l'installation de xformers. Démarrage en mode dégradé..." 
+[10:00:13,27] "Lancement de ComfyUI..." 
+usage: main.py [-h] [--listen [IP]] [--port PORT] [--tls-keyfile TLS_KEYFILE]
+               [--tls-certfile TLS_CERTFILE] [--enable-cors-header [ORIGIN]]
+               [--max-upload-size MAX_UPLOAD_SIZE]
+               [--base-directory BASE_DIRECTORY]
+               [--extra-model-paths-config PATH [PATH ...]]
+               [--output-directory OUTPUT_DIRECTORY]
+               [--temp-directory TEMP_DIRECTORY]
+               [--input-directory INPUT_DIRECTORY] [--auto-launch]
+               [--disable-auto-launch] [--cuda-device DEVICE_ID]
+               [--default-device DEFAULT_DEVICE_ID] [--cuda-malloc |
+               --disable-cuda-malloc] [--force-fp32 | --force-fp16]
+               [--fp32-unet | --fp64-unet | --bf16-unet | --fp16-unet |
+               --fp8_e4m3fn-unet | --fp8_e5m2-unet | --fp8_e8m0fnu-unet]
+               [--fp16-vae | --fp32-vae | --bf16-vae] [--cpu-vae]
+               [--fp8_e4m3fn-text-enc | --fp8_e5m2-text-enc |
+               --fp16-text-enc | --fp32-text-enc | --bf16-text-enc]
+               [--force-channels-last] [--directml [DIRECTML_DEVICE]]
+               [--oneapi-device-selector SELECTOR_STRING]
+               [--disable-ipex-optimize] [--supports-fp8-compute]
+               [--preview-method [none,auto,latent2rgb,taesd]]
+               [--preview-size PREVIEW_SIZE] [--cache-classic |
+               --cache-lru CACHE_LRU | --cache-none]
+               [--use-split-cross-attention | --use-quad-cross-attention |
+               --use-pytorch-cross-attention | --use-sage-attention |
+               --use-flash-attention] [--disable-xformers]
+               [--force-upcast-attention | --dont-upcast-attention]
+               [--gpu-only | --highvram | --normalvram | --lowvram |
+               --novram | --cpu] [--reserve-vram RESERVE_VRAM]
+               [--async-offload] [--force-non-blocking]
+               [--default-hashing-function {md5,sha1,sha256,sha512}]
+               [--disable-smart-memory] [--deterministic] [--fast [FAST ...]]
+               [--mmap-torch-files] [--disable-mmap] [--dont-print-server]
+               [--quick-test-for-ci] [--windows-standalone-build]
+               [--disable-metadata] [--disable-all-custom-nodes]
+               [--whitelist-custom-nodes WHITELIST_CUSTOM_NODES [WHITELIST_CUSTOM_NODES ...]]
+               [--disable-api-nodes] [--multi-user]
+               [--verbose [{DEBUG,INFO,WARNING,ERROR,CRITICAL}]]
+               [--log-stdout] [--front-end-version FRONT_END_VERSION]
+               [--front-end-root FRONT_END_ROOT]
+               [--user-directory USER_DIRECTORY]
+               [--enable-compress-response-body]
+               [--comfy-api-base COMFY_API_BASE] [--database-url DATABASE_URL]
+main.py: error: ambiguous option: --fp16 could match --fp16-unet, --fp16-vae, --fp16-text-enc
+[10:48:23,20] "=== Démarrage de ComfyUI - 25/01/2026 10:48:23,20 ===" 
+[10:48:23,68] "Vérification de xformers..." 
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ModuleNotFoundError: No module named 'xformers'
+[10:48:23,82] "xformers non fonctionnel. Tentative de réparation..." 
+WARNING: Skipping xformers as it is not installed.
+Looking in indexes: https://download.pytorch.org/whl/cu128
+Collecting xformers
+  Downloading https://download.pytorch.org/whl/cu128/xformers-0.0.34-cp39-abi3-win_amd64.whl.metadata (1.0 kB)
+Requirement already satisfied: numpy in d:\github\comfyui\venv\lib\site-packages (from xformers) (2.2.6)
+Collecting torch==2.10.0 (from xformers)
+  Downloading https://download.pytorch.org/whl/cu128/torch-2.10.0%2Bcu128-cp310-cp310-win_amd64.whl.metadata (29 kB)
+Requirement already satisfied: filelock in d:\github\comfyui\venv\lib\site-packages (from torch==2.10.0->xformers) (3.17.0)
+Requirement already satisfied: typing-extensions>=4.10.0 in d:\github\comfyui\venv\lib\site-packages (from torch==2.10.0->xformers) (4.12.2)
+Requirement already satisfied: sympy>=1.13.3 in d:\github\comfyui\venv\lib\site-packages (from torch==2.10.0->xformers) (1.14.0)
+Requirement already satisfied: networkx>=2.5.1 in d:\github\comfyui\venv\lib\site-packages (from torch==2.10.0->xformers) (3.4.2)
+Requirement already satisfied: jinja2 in d:\github\comfyui\venv\lib\site-packages (from torch==2.10.0->xformers) (3.1.6)
+Requirement already satisfied: fsspec>=0.8.5 in d:\github\comfyui\venv\lib\site-packages (from torch==2.10.0->xformers) (2025.9.0)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in d:\github\comfyui\venv\lib\site-packages (from sympy>=1.13.3->torch==2.10.0->xformers) (1.3.0)
+Requirement already satisfied: MarkupSafe>=2.0 in d:\github\comfyui\venv\lib\site-packages (from jinja2->torch==2.10.0->xformers) (3.0.2)
+Downloading https://download.pytorch.org/whl/cu128/xformers-0.0.34-cp39-abi3-win_amd64.whl (103.2 MB)
+   ---------------------------------------- 103.2/103.2 MB 96.9 MB/s  0:00:01
+Downloading https://download.pytorch.org/whl/cu128/torch-2.10.0%2Bcu128-cp310-cp310-win_amd64.whl (2867.4 MB)
+^C[17:42:10,89] "=== Démarrage de ComfyUI - 25/01/2026 17:42:10,89 ===" 
+[17:42:11,56] "Vérification de xformers..." 
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ModuleNotFoundError: No module named 'xformers'
+[17:42:11,74] "xformers non fonctionnel. Tentative de réparation..." 
+WARNING: Skipping xformers as it is not installed.
+Looking in indexes: https://download.pytorch.org/whl/cu128
+Collecting xformers
+  Using cached https://download.pytorch.org/whl/cu128/xformers-0.0.34-cp39-abi3-win_amd64.whl.metadata (1.0 kB)
+Requirement already satisfied: numpy in d:\github\comfyui\venv\lib\site-packages (from xformers) (2.2.6)
+Collecting torch==2.10.0 (from xformers)
+  Using cached https://download.pytorch.org/whl/cu128/torch-2.10.0%2Bcu128-cp310-cp310-win_amd64.whl.metadata (29 kB)
+Requirement already satisfied: filelock in d:\github\comfyui\venv\lib\site-packages (from torch==2.10.0->xformers) (3.17.0)
+Requirement already satisfied: typing-extensions>=4.10.0 in d:\github\comfyui\venv\lib\site-packages (from torch==2.10.0->xformers) (4.12.2)
+Requirement already satisfied: sympy>=1.13.3 in d:\github\comfyui\venv\lib\site-packages (from torch==2.10.0->xformers) (1.14.0)
+Requirement already satisfied: networkx>=2.5.1 in d:\github\comfyui\venv\lib\site-packages (from torch==2.10.0->xformers) (3.4.2)
+Requirement already satisfied: jinja2 in d:\github\comfyui\venv\lib\site-packages (from torch==2.10.0->xformers) (3.1.6)
+Requirement already satisfied: fsspec>=0.8.5 in d:\github\comfyui\venv\lib\site-packages (from torch==2.10.0->xformers) (2025.9.0)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in d:\github\comfyui\venv\lib\site-packages (from sympy>=1.13.3->torch==2.10.0->xformers) (1.3.0)
+Requirement already satisfied: MarkupSafe>=2.0 in d:\github\comfyui\venv\lib\site-packages (from jinja2->torch==2.10.0->xformers) (3.0.2)
+Using cached https://download.pytorch.org/whl/cu128/xformers-0.0.34-cp39-abi3-win_amd64.whl (103.2 MB)
+Downloading https://download.pytorch.org/whl/cu128/torch-2.10.0%2Bcu128-cp310-cp310-win_amd64.whl (2867.4 MB)
+   ---------------------------------------- 2.9/2.9 GB 54.9 MB/s  0:00:27
+Installing collected packages: torch, xformers
+  Attempting uninstall: torch
+    Found existing installation: torch 2.10.0.dev20251009+cu128
+    Uninstalling torch-2.10.0.dev20251009+cu128:
+      Successfully uninstalled torch-2.10.0.dev20251009+cu128
+^C
